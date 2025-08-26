@@ -1,0 +1,13 @@
+    (function($){
+    $(document).ready(function() {
+
+        
+        $('.parallax').each(function(){
+           $(this).parallax("50%", 0.4);
+        });
+
+        
+        
+    });
+    })(jQuery);
+     /*2025-08-26 04:27*//* JS Generator Execution Time: 0.00025296211242676 seconds */

@@ -1,0 +1,262 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7; 
+    }
+
+ 
+    .navbar {
+      background-color: #fafafa;
+      border-bottom: 1px solid #ddd;
+    }
+
+ /*    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    } */
+
+
+    .navbar-left {
+      font-size: 14px;
+      color: #777;
+    }
+
+    .navbar-left span {
+      font-weight: bold;
+      color: #555;
+    }
+
+
+    .navbar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .navbar-right a {
+      text-decoration: none;
+      color: #666;
+      font-size: 14px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-right a:hover {
+      color: #000;
+    }
+
+ 
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #fff;
+      border: 1px solid #ddd;
+      min-width: 140px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      z-index: 10;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 8px 12px;
+      color: #444;
+    }
+
+    .dropdown-content a:hover {
+      background: #f2f2f2;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icons a {
+      font-size: 16px;
+      color: #666;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #000;
+    }
+
+
+    .hamburger {
+      display: none;
+      font-size: 22px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+
+      .navbar-right {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px 0;
+        width: 100%;
+        background: #fafafa;
+        border-top: 1px solid #ddd;
+      }
+
+      .navbar-right.show {
+        display: flex;
+      }
+    }
+
+        header {
+      background: #fff;
+    }
+    .navbar-nav .nav-link {
+      font-weight: 500;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+    .navbar-nav .nav-link.active {
+      color: #f7b84b !important;
+    }
+
+    .nav-color{
+        color: black !important;
+        font-weight: bold;
+    }
+
+    .nav-color .nav-link:hover {
+    color: #f8b400 !important;
+  }
+  .humb:hover{
+    color: #f8b400 !important; 
+  }
+
+.hero-section {
+  position: relative;
+  background: url('https://wp.magnium-themes.com/thebuilt/thebuilt-9/wp-content/uploads/revslider/barrel-15/office-construct-1.jpg')
+    no-repeat center center/cover;
+  min-height: 100vh;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero-features {
+  position: absolute;
+
+  bottom: 30px;
+  left: 15px;
+  z-index: 2;
+}
+
+/* Scroll Down Arrow */
+.scroll-down {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  color: #fff;
+  z-index: 3;
+  animation: bounce 1.5s infinite;
+  text-decoration: none;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  40% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+  60% {
+    transform: translateX(-50%) translateY(-5px);
+  }
+}
+
+
+.hover-box {
+  position: relative;
+  background: #fff;
+  height: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hover-box:hover {
+  background: url('https://wp.magnium-themes.com/thebuilt/thebuilt-9/wp-content/uploads/2019/01/building-contruction.jpg') center/cover no-repeat;
+  color: #fff; 
+}
+
+.hover-content {
+  z-index: 2;
+  position: relative;
+  padding: 20px;
+}
+.card {
+  position: relative;
+  overflow: hidden;
+  border: none;
+
+
+ 
+}
+
+.card img {
+  transition: all 0.4s ease;
+  height: 350px;
+
+   
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0);
+  transition: background 0.4s ease;
+}
+
+.card:hover::after {
+  background: rgba(0,0,0,0.5);
+}
